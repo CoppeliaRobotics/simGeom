@@ -1779,7 +1779,7 @@ list transformedPoints=simGeom.getTransformedPoints(list points,list pos,list eu
 #### Parameters:
 
 - **points** (float[]): the points to transform.
-- **transformationMatrix** (float[12]): a transformation matrix: 12 values (the last row of the 4x4 matrix (0,0,0,1) is not needed). The x-axis of the orientation component is (matrix[1],matrix[5],matrix[9]), the y-axis of the orientation component is (matrix[2],matrix[6],matrix[10]), the z-axis of the orientation component is (matrix[3],matrix[7],matrix[11]), and the translation component is (matrix[4],matrix[8],matrix[12]).
+- **transformationMatrix** (float[12]): a transformation matrix: 12 values (the last row of the 4×4 matrix (0,0,0,1) is not needed). The x-axis of the orientation component is (matrix[1],matrix[5],matrix[9]), the y-axis of the orientation component is (matrix[2],matrix[6],matrix[10]), the z-axis of the orientation component is (matrix[3],matrix[7],matrix[11]), and the translation component is (matrix[4],matrix[8],matrix[12]).
 - **pos** (float[3]): a position.
 - **quaternion** (float[4]): a quaternion.
 - **eulerAngles** (float[3]): Euler angles.
